@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>ポートフォリオ</title>
+	<meta name="description" content="ポートフォリオサイトです。" />
+	<!-- モバイルブラウザが電話番号の検出やリンク化を行わないように設定しています。 -->
+	<meta name="format-detection" content="telephone=no" />
+	<!--　フォント　-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
+	<!-- reset.cssは、destyleを使用しています。 -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css" />
+	<!-- スタイルシート（css）を呼び出しています -->
+	<link rel="stylesheet" href="assets/css/style.css" />
+	<!-- スワイパー　-->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+</head>
+
+<body class="body">
+	<!-- ここから記述します。 -->
+
+	<header class="header">
+		<div class="header-inner">
+			<h1 class="header-title">Portfolio</h1>
+			
+			<nav class="nav">
+				<ul class="header-ul">
+					<li class="header-li">
+						<a class="header-link" href="#works">Works</a>
+					</li>
+					<li class="header-li">
+						<a class="header-link" href="#service">Service</a>
+					</li>
+					<li class="header-li">
+						<a class="header-link" href="#about">About</a>
+					</li>
+					<!-- <li class="header-li">
+						<a class="header-link" href="#contact">Contact</a>
+					</li> -->
+				</ul>
+			</nav>
+
+			<!-- ハンバーガーボタン -->
+			<button class="hamburger" aria-label="メニュー">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+		</div>
+
+		<div class="overlay">
+		</div>
+<!-- 修正３ -->
+
+	</header>
+
+	<main class="main">
+		<section class="firstview">
+			<div class="slide">
+				<ul class="slide-list">
+					<li class="slide-item">
+						<img src="assets/img/fv-img01.jpg" alt="ファーストビューさくら">
+					</li>
+					<li class="slide-item">
+						<img src="assets/img/fv-img02.jpg" alt="ファーストビューみどり">
+					</li>
+				</ul>
+			</div>
+			<div class="wrapper">
+				<div class="firstview-inner">
+					<h2 class="firstview-title">SAORI'S SCENERY</h2>
+					<p class="firstview-text">ホームページの運用/作成</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="works" id="works">
+			<div class="wrapper">
+				<h2 class="section-title">Works</h2>
+				<div class="swiper works-swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<a href="https://saori216.github.io/smile-cooking2/">
+							<img src="assets/img/works01.jpg" alt="スクールサイト">
+							<p class="works-text">スクールサイト</p>
+							</a>
+						</div>
+    					<div class="swiper-slide">
+							<a href="https://saori216.github.io/gnamgnam/">
+							<img src="assets/img/works02.jpg" alt="レストランサイト">
+							<p class="works-text">レストランサイト</p>
+							</a>
+						</div>
+   						 <div class="swiper-slide">
+							<a href="https://saori216.github.io/flower-room2/">
+								<img src="assets/img/works03.jpg" alt="ショップサイト">
+						<p class="works-text">ショップサイト</p>
+					</a>
+					</div>
+					<!-- <div class="swiper-slide">
+							<a href="#">
+							<img src="assets/img/works01.jpg" alt="スクールサイト">
+						<p class="works-text">スクールサイト</p>
+						</a>
+						</div>
+    					<div class="swiper-slide">
+							<a href="#">
+							<img src="assets/img/works02.jpg" alt="レストランサイト">
+						<p class="works-text">レストランサイト</p>
+						</a>
+					</div> 
+					<div class="swiper-slide">
+							<a href="#">
+							<img src="assets/img/works03.jpg" alt="ショップサイト">
+						<p class="works-text">ショップサイト</p>
+						</a>
+					</div> -->
+				</div>
+
+				<!-- 矢印 -->
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+				</div>
+
+				<div class="btn-container">
+					<!-- <a href="#" class="btn">お問い合わせ</a> -->
+				</div>
+			</div>
+		</section>
+
+		<section class="service" id="service">
+			<div class="wrapper">
+				<h2 class="section-title">Service</h2>
+				<div class="service-grid">
+					<div class="service-item">
+						<img src="assets/img/service01.jpg" alt="コーディング">
+						<p class="service-title">コーディング</p>
+						<p class="service-text">
+							お客様の声をしっかりとヒアリングし、シンプルで管理しやすいWebサイトを制作します。スマホ・タブレットも対応可能！美しく見やすいデザインを心がけています。</p>
+					</div>
+					<div class="service-item">
+						<img src="assets/img/service02.jpg" alt="WordPress構築">
+						<p class="service-title">WordPress構築</p>
+						<p class="service-text">更新しやすく、長く使えるWordPressサイトを制作します。日々の情報発信や内容変更が無理なく続けられるよう、シンプルな設計でご提案します。
+						</p>
+					</div>
+					<div class="service-item">
+						<img src="assets/img/service03.jpg" alt="運用・修正対応">
+						<p class="service-title">運用・修正対応</p>
+						<p class="service-text">公開後の「ちょっと直したい」に柔軟に対応します。文章変更・画像差し替えなど、継続的なサポートで安心してサイトを運用できます。</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="about" id="about">
+			<div class="wrapper">
+				<h2 class="section-title">About</h2>
+				<div class="about-inner">
+					<div class="about-image">
+						<img src="assets/img/profile.png" alt="プロフィール画像">
+					</div>
+					<div class="about-content">
+						<p class="about-title">さおり</p>
+						<p class="about-text">
+							新しいことに積極的に挑戦する姿勢を大切にし、日々の業務では丁寧で読みやすいコーディングを心がけています。お客様一人ひとりと誠実に向き合い、要望や課題を素直に、まっすぐ受け止めることで、信頼される成果を提供できるよう努めています。
+						</p>
+						<p class="about-title">スキルと使用可能なツール</p>
+						<p class="about-text">HTML / CSS / JavaScript、Figma、WordPress </p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- <section class="contact" id="contact">
+			<div class="wrapper">
+				<h2 class="section-title">Contact</h2>
+				<p>サービスに興味を持っていただき、ありがとうございます。</br>ご相談や無料のお見積もりご依頼はこちらのお問い合わせフォームよりお気軽にご連絡ください。</p>
+				<form action="">
+					<dl>
+						<dt>
+							<label for="name">お名前</label>
+							<span class="required">必須</span>
+						</dt>
+						<dd>
+							<input id="name" type="text" required />
+						</dd>
+						<dt>
+							<label for="email">メールアドレス</label>
+							<span class="required">必須</span>
+						</dt>
+						<dd>
+							<input id="email" type="email" required />
+						</dd>
+						<dt>
+							<label for="textarea">お問い合わせ内容</label>
+							<span class="required">必須</span>
+						</dt>
+						<dd>
+							<input id="textarea" type="textarea" required />
+						</dd>
+					</dl>
+					<div class="btn-container">
+						<a href="#" class="btn">送　信</a>
+					</div>
+				</form>
+			</div>
+		</section> -->
+	</main>
+
+	<footer class="footer">
+		<p class="footer-copyright">© 2026
+			Saori’s portfolio</p>
+	</footer>
+
+	
+</body>
+<!-- すワイパーのCDN -->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<!-- JSを呼び出しています -->
+ <script src="assets/js/main.js"></script>
+
+
+</html>
